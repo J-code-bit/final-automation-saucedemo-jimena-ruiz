@@ -1,4 +1,4 @@
-# 🧪 Pre-Entrega Automation Testing - SauceDemo
+# 🧪 Entrega Final Automation Testing - SauceDemo
 
 Proyecto de automatización de pruebas desarrollado en el marco del curso de **Automation QA** de **Talento Tech**.
 
