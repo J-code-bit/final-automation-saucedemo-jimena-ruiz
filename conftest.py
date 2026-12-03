@@ -36,4 +36,9 @@ def pytest_runtest_makereport(item,call):
         carpeta.mkdir(parents=True,exist_ok=True)
         archivo = carpeta / f"{item.name}.png"  
         
-        driver.save_screenshot(str(archivo))   
+        driver.save_screenshot(str(archivo)) 
+        
+        imagen = base64.b64encode(archivo.read_bytes()).decode("utf-8")
+        report.extras = [
+            pytest_html.extras.png(imagen, name="Screenshot")
+        ]  
