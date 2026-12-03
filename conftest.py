@@ -1,6 +1,10 @@
 import pytest
 from selenium import webdriver
 
+import pytest_html
+import pathlib
+import base64
+
 @pytest.fixture
 def driver():
     driver = webdriver.Chrome()
@@ -24,3 +28,12 @@ def headers():
 def pytest_runtest_makereport(item,call):
     outcome = yield
     report = outcome.get_result()
+    
+    if report.when == "call" and report.failed:
+        driver = item.funcargs.get("driver")
+        
+        carpeta = pathlib.Path("reports/screenshots")
+        carpeta.mkdir(parents=True,exist_ok=True)
+        archivo = carpeta / f"{item.name}.png"  
+        
+        driver.save_screenshot(str(archivo))   
