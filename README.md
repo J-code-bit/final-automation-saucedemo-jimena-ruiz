@@ -62,6 +62,8 @@ final-automation-saucedemo-jimena-ruiz/
 ├── requirements.txt      # Listado de dependencias del proyecto
 └── README.md               # Documentación del proyecto
 
+```
+
 ---
 
 ## ⚙️ Instalación y Configuración
