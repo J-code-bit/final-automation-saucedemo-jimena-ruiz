@@ -1,0 +1,13 @@
+2026-12-03 02:30:34,256 INFO talento_tech - Inicializando la prueba de carrito
+2026-12-03 02:30:34,256 INFO talento_tech - Ingresando a la pagina web de prueba
+2026-12-03 02:30:35,183 INFO talento_tech - Iniciando sesion con credenciales validas
+2026-12-03 02:30:35,549 INFO talento_tech - Sesion iniciada correctamente
+2026-12-03 02:30:35,549 INFO talento_tech - Ingresando a la pagina de inventario
+2026-12-03 02:30:35,549 INFO talento_tech - Leyendo el primer producto del JSON
+2026-12-03 02:30:35,557 INFO talento_tech - Agregando producto del JSON al carrito
+2026-12-03 02:30:35,557 ERROR talento_tech - Error durante la prueba de carrito
+Traceback (most recent call last):
+  File "C:\Users\jimen\OneDrive\Escritorio\CURSOS\AutomationQA\pruebasPy\final-automation-saucedemo-jimena-ruiz\tests\test_cart.py", line 31, in test_cart
+    inventory_page.agregar_producto(producto["nombre"])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'InventoryPage' object has no attribute 'agregar_producto'. Did you mean: 'obtener_productos'?
