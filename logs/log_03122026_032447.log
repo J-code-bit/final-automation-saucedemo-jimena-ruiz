@@ -1,0 +1,34 @@
+2026-12-03 03:24:51,694 INFO talento_tech - Inicializando la prueba de carrito
+2026-12-03 03:24:51,694 INFO talento_tech - Ingresando a la pagina web de prueba
+2026-12-03 03:24:52,548 INFO talento_tech - Iniciando sesion con credenciales validas
+2026-12-03 03:24:52,895 INFO talento_tech - Sesion iniciada correctamente
+2026-12-03 03:24:52,895 INFO talento_tech - Ingresando a la pagina de inventario
+2026-12-03 03:24:52,895 INFO talento_tech - Leyendo el primer producto del JSON
+2026-12-03 03:24:52,899 INFO talento_tech - Agregando producto del JSON al carrito
+2026-12-03 03:24:52,899 ERROR talento_tech - Error durante la prueba de carrito
+Traceback (most recent call last):
+  File "C:\Users\jimen\OneDrive\Escritorio\CURSOS\AutomationQA\pruebasPy\final-automation-saucedemo-jimena-ruiz\tests\test_cart.py", line 31, in test_cart
+    inventory_page.agregar_producto(producto["nombre"])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'InventoryPage' object has no attribute 'agregar_producto'. Did you mean: 'obtener_productos'?
+2026-12-03 03:24:56,400 INFO talento_tech - Inicializando la prueba de Inventario
+2026-12-03 03:24:56,400 INFO talento_tech - Ingresando a la pagina web
+2026-12-03 03:24:56,775 INFO talento_tech - Ingresando credenciales para iniciar sesion
+2026-12-03 03:24:57,111 INFO talento_tech - Sesion iniciada correctamente
+2026-12-03 03:24:57,151 INFO talento_tech - Productos de la pagina web capturados
+2026-12-03 03:24:57,151 INFO talento_tech - Prueba de cantidad de productos validada
+2026-12-03 03:24:57,217 INFO talento_tech - Prueba de integridad de la informacion de los productos validada
+2026-12-03 03:24:57,228 INFO talento_tech - Prueba de visibilidad del menu en la pagina validada
+2026-12-03 03:24:57,241 INFO talento_tech - Prueba de visibilidad del filtro en la pagina validada
+2026-12-03 03:25:00,231 INFO talento_tech - Iniciando prueba de login
+2026-12-03 03:25:00,661 INFO talento_tech - Pagina abierta correctamente
+2026-12-03 03:25:01,077 INFO talento_tech - Ingreso de credenciales
+2026-12-03 03:25:01,152 INFO talento_tech - Login exitoso
+2026-12-03 03:25:04,144 INFO talento_tech - Iniciando prueba de login
+2026-12-03 03:25:05,099 INFO talento_tech - Pagina abierta correctamente
+2026-12-03 03:25:05,369 INFO talento_tech - Ingreso de credenciales
+2026-12-03 03:25:05,401 INFO talento_tech - Prueba de mensaje de error valida
+2026-12-03 03:25:08,366 INFO talento_tech - Iniciando prueba de login
+2026-12-03 03:25:08,718 INFO talento_tech - Pagina abierta correctamente
+2026-12-03 03:25:09,063 INFO talento_tech - Ingreso de credenciales
+2026-12-03 03:25:09,095 INFO talento_tech - Prueba de mensaje de error valida
